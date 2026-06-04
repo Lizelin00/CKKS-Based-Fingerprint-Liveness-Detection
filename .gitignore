@@ -1,0 +1,24 @@
+# dataset
+last/
+trainDigitalPersona/
+testDP/
+
+# models
+*.pth
+*.pt
+*.ckpt
+
+# cache
+__pycache__/
+.cache/
+*.pyc
+
+# logs
+logs/
+outputs/
+results/
+
+storage/
+*.pth
+*.pt
+*.ckpt
